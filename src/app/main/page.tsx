@@ -123,7 +123,7 @@ export default function LovePage() {
               <p className="text-lg text-gray-700 leading-relaxed animate-fade-in-delayed-4">
                 Em không biết tương lai sẽ ra sao, chỉ mong chị luôn vui vẻ,
                 được sống với những điều khiến chị hạnh phúc nhất. Còn em, vẫn
-                sẽ ở đây — âm thầm dõi theo.
+                sẽ ở đây !!!.
               </p>
 
               <p className="text-2xl font-bold text-rose-600 mt-8 animate-bounce-gentle">
